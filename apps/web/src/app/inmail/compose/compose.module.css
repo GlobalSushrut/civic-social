@@ -1,0 +1,261 @@
+.container {
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.subtitle {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.headerActions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.backLink {
+  font-size: 14px;
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 12px;
+}
+
+.sidebarCard {
+  padding: 12px;
+}
+
+.sidebarTop {
+  margin-bottom: 10px;
+}
+
+.recipientList {
+  display: grid;
+  gap: 8px;
+}
+
+.recipientRow {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 10px;
+  align-items: center;
+  text-align: left;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: white;
+}
+
+.recipientRowActive {
+  border-color: rgba(37,99,235,0.35);
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+
+.recipientAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: rgba(0,0,0,0.06);
+  font-weight: 700;
+}
+
+.recipientInfo {
+  display: grid;
+  gap: 4px;
+}
+
+.recipientNameRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.recipientName {
+  font-weight: 700;
+}
+
+.recipientContext {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.emptyRecipients {
+  padding: 10px;
+  opacity: 0.75;
+}
+
+.composer {
+  display: grid;
+  gap: 12px;
+}
+
+.composerCard {
+  padding: 12px;
+}
+
+.modeRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.modeButton {
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0,0,0,0.12);
+  background: white;
+  font-weight: 600;
+}
+
+.modeButtonActive {
+  border-color: rgba(37,99,235,0.45);
+  background: rgba(37,99,235,0.08);
+}
+
+.toRow {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.toPill,
+.contextPill {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(0,0,0,0.05);
+}
+
+.toLabel,
+.contextLabel {
+  opacity: 0.7;
+  font-size: 12px;
+}
+
+.toValue,
+.contextValue {
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.subjectRow {
+  margin-bottom: 10px;
+}
+
+.messageRow {
+  margin-bottom: 10px;
+}
+
+.actionsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.hint {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.previewCard {
+  padding: 12px;
+}
+
+.previewHeader {
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.previewThread {
+  display: grid;
+  gap: 10px;
+}
+
+.previewMeta {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.previewAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: rgba(0,0,0,0.06);
+  font-weight: 700;
+}
+
+.previewName {
+  font-weight: 800;
+}
+
+.previewSub {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.previewBubbles {
+  display: grid;
+  gap: 10px;
+}
+
+.bubbleOther,
+.bubbleSelf {
+  max-width: 80%;
+  padding: 10px 12px;
+  border-radius: 14px;
+}
+
+.bubbleOther {
+  background: rgba(0,0,0,0.06);
+  justify-self: start;
+}
+
+.bubbleSelf {
+  background: rgba(37,99,235,0.10);
+  border: 1px solid rgba(37,99,235,0.22);
+  justify-self: end;
+}
+
+.bubbleText {
+  white-space: pre-wrap;
+}
+
+.bubbleTime {
+  margin-top: 6px;
+  font-size: 11px;
+  opacity: 0.6;
+}
+
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

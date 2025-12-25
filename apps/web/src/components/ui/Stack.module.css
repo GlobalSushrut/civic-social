@@ -1,0 +1,94 @@
+.stack {
+  display: flex;
+}
+
+.stack.vertical {
+  flex-direction: column;
+}
+
+.stack.horizontal {
+  flex-direction: row;
+}
+
+.stack.wrap {
+  flex-wrap: wrap;
+}
+
+/* Spacing */
+.stack.vertical.spacing-xs > * + * {
+  margin-top: 0.25rem;
+}
+
+.stack.vertical.spacing-sm > * + * {
+  margin-top: 0.5rem;
+}
+
+.stack.vertical.spacing-md > * + * {
+  margin-top: 1rem;
+}
+
+.stack.vertical.spacing-lg > * + * {
+  margin-top: 1.5rem;
+}
+
+.stack.vertical.spacing-xl > * + * {
+  margin-top: 2rem;
+}
+
+.stack.horizontal.spacing-xs > * + * {
+  margin-left: 0.25rem;
+}
+
+.stack.horizontal.spacing-sm > * + * {
+  margin-left: 0.5rem;
+}
+
+.stack.horizontal.spacing-md > * + * {
+  margin-left: 1rem;
+}
+
+.stack.horizontal.spacing-lg > * + * {
+  margin-left: 1.5rem;
+}
+
+.stack.horizontal.spacing-xl > * + * {
+  margin-left: 2rem;
+}
+
+/* Alignment */
+.stack.align-start {
+  align-items: flex-start;
+}
+
+.stack.align-center {
+  align-items: center;
+}
+
+.stack.align-end {
+  align-items: flex-end;
+}
+
+.stack.align-stretch {
+  align-items: stretch;
+}
+
+/* Justification */
+.stack.justify-start {
+  justify-content: flex-start;
+}
+
+.stack.justify-center {
+  justify-content: center;
+}
+
+.stack.justify-end {
+  justify-content: flex-end;
+}
+
+.stack.justify-between {
+  justify-content: space-between;
+}
+
+.stack.justify-around {
+  justify-content: space-around;
+}

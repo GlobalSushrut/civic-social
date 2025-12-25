@@ -1,0 +1,7 @@
+.container { padding: 1.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 1rem; }
+.metric { text-align: center; }
+.label { display: block; font-size: 0.875rem; color: #6b7280; }
+.value { display: block; font-size: 1.5rem; font-weight: 700; margin: 0.5rem 0; }
+.positive { color: #10b981; }
+.negative { color: #ef4444; }

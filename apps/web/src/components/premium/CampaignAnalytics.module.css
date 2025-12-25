@@ -1,0 +1,5 @@
+.container { padding: 1.5rem; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
+.stat { text-align: center; }
+.label { display: block; font-size: 0.875rem; color: #6b7280; }
+.value { display: block; font-size: 1.5rem; font-weight: 700; color: #111827; }

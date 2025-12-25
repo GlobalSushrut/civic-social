@@ -1,0 +1,394 @@
+.container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+.filterButton,
+.filterActive {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.filterButton:hover {
+  background: #f5f5f5;
+}
+
+.filterActive {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.loading,
+.empty {
+  text-align: center;
+  padding: 48px;
+  color: #666;
+}
+
+.disputeList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.disputeCard {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  transition: box-shadow 0.2s;
+}
+
+.disputeCard:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.disputeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.disputeType {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.statusBadge {
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.statusPending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.statusVoting {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.statusMediation {
+  background: #fce7f3;
+  color: #9f1239;
+}
+
+.statusResolved {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.statusDefault {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.disputeParties {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 12px;
+}
+
+.party {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.label {
+  font-size: 14px;
+  color: #666;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.disputeDescription {
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.voteStats {
+  display: flex;
+  gap: 24px;
+  padding: 12px;
+  background: #f0f9ff;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.voteStat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.voteLabel {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.voteCount {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e40af;
+}
+
+.disputeActions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.viewButton,
+.resolveButton,
+.escalateButton,
+.voteButton {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.viewButton {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.viewButton:hover {
+  background: #e5e7eb;
+}
+
+.resolveButton {
+  background: #10b981;
+  color: white;
+}
+
+.resolveButton:hover {
+  background: #059669;
+}
+
+.escalateButton {
+  background: #f59e0b;
+  color: white;
+}
+
+.escalateButton:hover {
+  background: #d97706;
+}
+
+.voteButton {
+  background: #2563eb;
+  color: white;
+}
+
+.voteButton:hover {
+  background: #1d4ed8;
+}
+
+.voteButton:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.disputeTime {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.modalHeader h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #9ca3af;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.closeButton:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.modalContent {
+  padding: 24px;
+}
+
+.modalSection {
+  margin-bottom: 24px;
+}
+
+.modalSection h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.modalSection p {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  margin-bottom: 12px;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 12px;
+  background: white;
+}
+
+.select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.modalActions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 16px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .filters {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .disputeParties {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .voteStats {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .disputeActions {
+    flex-direction: column;
+  }
+
+  .modal {
+    width: 95%;
+    max-height: 90vh;
+  }
+}

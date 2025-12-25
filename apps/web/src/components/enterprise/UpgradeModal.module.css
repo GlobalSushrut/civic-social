@@ -1,0 +1,77 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.billingToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 0.5rem;
+}
+
+.toggleLabel {
+  font-weight: 500;
+  color: #374151;
+}
+
+.toggleButtons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.savingsBadge {
+  margin-left: 0.5rem;
+}
+
+.confirmSection {
+  padding: 1.5rem;
+  background: #eff6ff;
+  border: 2px solid #3b82f6;
+  border-radius: 0.5rem;
+}
+
+.confirmInfo {
+  margin-bottom: 1.5rem;
+}
+
+.confirmInfo h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+  color: #1e40af;
+}
+
+.confirmInfo p {
+  margin: 0.5rem 0;
+  color: #1e40af;
+}
+
+.proration {
+  font-size: 0.875rem;
+  color: #3b82f6 !important;
+}
+
+.confirmActions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+@media (max-width: 768px) {
+  .billingToggle {
+    flex-direction: column;
+  }
+
+  .toggleButtons {
+    width: 100%;
+  }
+
+  .toggleButtons button {
+    flex: 1;
+  }
+}

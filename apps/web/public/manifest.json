@@ -1,0 +1,9 @@
+{
+  "name": "Civic Evidence — Web",
+  "short_name": "Civic",
+  "display": "standalone",
+  "start_url": "/",
+  "background_color": "#F6F7F8",
+  "theme_color": "#1E2A3A",
+  "icons": []
+}

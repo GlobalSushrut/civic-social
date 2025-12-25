@@ -1,0 +1,54 @@
+.container {
+  padding: 1.5rem;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 1.5rem 0;
+}
+
+.usageItems {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.usageItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.usageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.usageLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.usageValue {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.usageFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+}
+
+.percentage {
+  color: #6b7280;
+}
+
+.remaining {
+  color: #9ca3af;
+}

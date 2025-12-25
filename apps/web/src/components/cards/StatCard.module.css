@@ -1,0 +1,121 @@
+.card {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: var(--transition-all);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background-color: var(--gray-100);
+  border-radius: var(--radius-md);
+  font-size: var(--text-xl);
+}
+
+.value {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  line-height: var(--leading-none);
+}
+
+.trend {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+}
+
+.trendIcon {
+  font-size: var(--text-base);
+}
+
+.trendValue {
+  font-weight: var(--font-bold);
+}
+
+.trendLabel {
+  color: var(--text-tertiary);
+  font-weight: var(--font-normal);
+}
+
+.trendUp {
+  color: var(--success);
+}
+
+.trendDown {
+  color: var(--danger);
+}
+
+/* Variants */
+.primary {
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%);
+}
+
+.primary .label,
+.primary .value {
+  color: var(--primary-dark);
+}
+
+.primary .icon {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.success {
+  background: linear-gradient(135deg, var(--success-light) 0%, var(--success) 100%);
+}
+
+.success .label,
+.success .value {
+  color: var(--success-dark);
+}
+
+.success .icon {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.warning {
+  background: linear-gradient(135deg, var(--warning-light) 0%, var(--warning) 100%);
+}
+
+.warning .label,
+.warning .value {
+  color: var(--warning-dark);
+}
+
+.warning .icon {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.danger {
+  background: linear-gradient(135deg, var(--danger-light) 0%, var(--danger) 100%);
+}
+
+.danger .label,
+.danger .value {
+  color: var(--danger-dark);
+}
+
+.danger .icon {
+  background-color: rgba(255, 255, 255, 0.3);
+}

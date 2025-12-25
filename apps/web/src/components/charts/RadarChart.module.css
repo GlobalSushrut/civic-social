@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.svg {
+  display: block;
+}
+
+.label {
+  font-size: 12px;
+  fill: #374151;
+  font-weight: 500;
+}

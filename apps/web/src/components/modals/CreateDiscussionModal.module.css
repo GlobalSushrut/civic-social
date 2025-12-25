@@ -1,0 +1,103 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.issueInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  background-color: var(--gray-50);
+  border-radius: var(--radius-md);
+}
+
+.issueLabel {
+  font-size: var(--text-xs);
+  font-weight: var(--font-medium);
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+}
+
+.issueTitle {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+}
+
+.parentPost {
+  padding: var(--space-4);
+  background-color: var(--primary-light);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius-md);
+}
+
+.parentLabel {
+  font-size: var(--text-xs);
+  font-weight: var(--font-medium);
+  color: var(--primary-dark);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  display: block;
+  margin-bottom: var(--space-2);
+}
+
+.parentContent {
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  line-height: var(--leading-normal);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.mediaSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.fileInput {
+  display: none;
+}
+
+.mediaLabel {
+  cursor: pointer;
+}
+
+.mediaCount {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.guidelines {
+  padding: var(--space-4);
+  background-color: var(--warning-light);
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--warning);
+}
+
+.guidelinesTitle {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--warning-dark);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.guidelinesList {
+  margin: 0;
+  padding-left: var(--space-5);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  line-height: var(--leading-relaxed);
+}
+
+.guidelinesList li {
+  margin-bottom: var(--space-1);
+}

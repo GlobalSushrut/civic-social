@@ -1,0 +1,75 @@
+.grid {
+  display: grid;
+}
+
+.grid.cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.grid.cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid.cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.grid.cols-6 {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.grid.cols-12 {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.grid.gap-xs {
+  gap: 0.5rem;
+}
+
+.grid.gap-sm {
+  gap: 0.75rem;
+}
+
+.grid.gap-md {
+  gap: 1rem;
+}
+
+.grid.gap-lg {
+  gap: 1.5rem;
+}
+
+.grid.gap-xl {
+  gap: 2rem;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 640px) {
+  .grid.responsive.cols-2,
+  .grid.responsive.cols-3,
+  .grid.responsive.cols-4,
+  .grid.responsive.cols-6,
+  .grid.responsive.cols-12 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+  .grid.responsive.cols-3,
+  .grid.responsive.cols-4,
+  .grid.responsive.cols-6,
+  .grid.responsive.cols-12 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .grid.responsive.cols-4,
+  .grid.responsive.cols-6,
+  .grid.responsive.cols-12 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

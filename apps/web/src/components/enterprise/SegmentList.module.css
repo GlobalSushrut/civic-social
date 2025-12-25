@@ -1,0 +1,113 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.segmentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.segmentCard {
+  padding: 1.5rem;
+}
+
+.segmentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.segmentInfo {
+  flex: 1;
+  margin-right: 1rem;
+}
+
+.segmentName {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+}
+
+.segmentDescription {
+  color: #6b7280;
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.segmentFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.segmentDate {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.segmentActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.empty {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.empty h3 {
+  margin: 0 0 0.5rem 0;
+}
+
+.empty p {
+  color: #6b7280;
+  margin: 0 0 1.5rem 0;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .segmentFooter {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .segmentActions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}

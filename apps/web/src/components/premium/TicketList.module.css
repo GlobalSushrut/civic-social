@@ -1,0 +1,5 @@
+.container { padding: 1.5rem; }
+.list { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1rem; }
+.item { display: flex; justify-content: space-between; padding: 1rem; background: #f9fafb; border-radius: 0.5rem; }
+.subject { font-weight: 600; }
+.date { font-size: 0.875rem; color: #6b7280; }

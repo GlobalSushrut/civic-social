@@ -1,0 +1,119 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  cursor: pointer;
+  user-select: none;
+}
+
+.input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle {
+  position: relative;
+  display: inline-block;
+  border-radius: var(--radius-full);
+  background-color: var(--gray-300);
+  transition: var(--transition-all);
+  flex-shrink: 0;
+}
+
+/* Sizes */
+.sm {
+  width: 36px;
+  height: 20px;
+}
+
+.md {
+  width: 44px;
+  height: 24px;
+}
+
+.lg {
+  width: 52px;
+  height: 28px;
+}
+
+.slider {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-full);
+  transition: var(--transition-transform);
+  box-shadow: var(--shadow-sm);
+}
+
+.sm .slider {
+  width: 16px;
+  height: 16px;
+}
+
+.md .slider {
+  width: 20px;
+  height: 20px;
+}
+
+.lg .slider {
+  width: 24px;
+  height: 24px;
+}
+
+/* Checked State */
+.input:checked + .toggle {
+  background-color: var(--primary);
+}
+
+.input:checked + .sm .slider {
+  transform: translateX(16px);
+}
+
+.input:checked + .md .slider {
+  transform: translateX(20px);
+}
+
+.input:checked + .lg .slider {
+  transform: translateX(24px);
+}
+
+/* Focus State */
+.input:focus-visible + .toggle {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Disabled State */
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.disabled .label {
+  cursor: not-allowed;
+}
+
+.labelContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.labelText {
+  font-size: var(--text-base);
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+}
+
+.helperText {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}

@@ -1,0 +1,76 @@
+version: "3.3"
+services:
+  postgres:
+    image: postgis/postgis:15-3.4
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-civic}
+      POSTGRES_USER: ${POSTGRES_USER:-civic}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-civic}
+    ports:
+      - "${POSTGRES_PORT_HOST:-5433}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/postgres/init:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-civic} -d ${POSTGRES_DB:-civic}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    ports:
+      - "${REDIS_PORT_HOST:-6379}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  minio:
+    image: minio/minio:RELEASE.2024-09-22T00-33-43Z
+    environment:
+      MINIO_ROOT_USER: ${S3_ACCESS_KEY:-minio}
+      MINIO_ROOT_PASSWORD: ${S3_SECRET_KEY:-minio123}
+    command: server /data --console-address ":9001"
+    ports:
+      - "${MINIO_PORT_HOST:-9000}:9000"
+      - "${MINIO_CONSOLE_PORT_HOST:-9001}:9001"
+    volumes:
+      - minio:/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:9000/minio/health/ready"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  adminer:
+    image: adminer:4
+    ports:
+      - "${ADMINER_PORT_HOST:-8080}:8080"
+    depends_on:
+      - postgres
+
+  stack-info:
+    image: alpine:3.20
+    depends_on:
+      - postgres
+      - redis
+      - minio
+      - adminer
+    command:
+      - /bin/sh
+      - -lc
+      - |
+        echo "";
+        echo "=== Civic Social Stack URLs ===";
+        echo "Web:      http://localhost:${WEB_PORT_HOST:-3000}";
+        echo "API:      http://localhost:${API_PORT_HOST:-3002}/api/health";
+        echo "DB:       postgres://${POSTGRES_USER:-civic}:${POSTGRES_PASSWORD:-civic}@localhost:${POSTGRES_PORT_HOST:-5433}/${POSTGRES_DB:-civic}";
+        echo "Adminer:  http://localhost:${ADMINER_PORT_HOST:-8080} (System: PostgreSQL, Server: postgres, Port: 5432)";
+        echo "MinIO:    http://localhost:${MINIO_CONSOLE_PORT_HOST:-9001} (console)";
+        echo "";
+        tail -f /dev/null
+
+volumes:
+  pgdata:
+  minio:

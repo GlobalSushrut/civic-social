@@ -1,0 +1,123 @@
+.container {
+  padding: 1.5rem;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0 0 1.5rem 0;
+}
+
+.heatmap {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.yAxis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding-top: 2rem;
+}
+
+.yLabel {
+  font-size: 0.75rem;
+  color: #6b7280;
+  height: 32px;
+  display: flex;
+  align-items: center;
+}
+
+.grid {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.xAxis {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 0.5rem;
+}
+
+.xLabel {
+  font-size: 0.75rem;
+  color: #6b7280;
+  width: 32px;
+  text-align: center;
+}
+
+.cells {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.row {
+  display: flex;
+  gap: 2px;
+}
+
+.cell {
+  width: 32px;
+  height: 32px;
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.cell:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cellValue {
+  font-size: 0.625rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  justify-content: center;
+}
+
+.legendLabel {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.legendColors {
+  display: flex;
+  gap: 2px;
+}
+
+.legendColor {
+  width: 16px;
+  height: 16px;
+  border-radius: 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .cell {
+    width: 24px;
+    height: 24px;
+  }
+
+  .xLabel,
+  .yLabel {
+    font-size: 0.625rem;
+  }
+}

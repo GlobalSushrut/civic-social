@@ -1,0 +1,380 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-4);
+}
+
+/* Profile Header */
+.headerCard {
+  padding: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+
+.profileHeader {
+  display: flex;
+  gap: var(--space-6);
+  align-items: flex-start;
+}
+
+.profileInfo {
+  flex: 1;
+}
+
+.nameSection {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+}
+
+.displayName {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.bio {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-4) 0;
+  line-height: var(--leading-relaxed);
+}
+
+.profileAddress {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background-color: var(--gray-50);
+  border-radius: var(--radius-md);
+}
+
+.addressLabel {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-secondary);
+}
+
+.address {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+}
+
+.copyButton {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+  background: none;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition-all);
+  font-family: var(--font-primary);
+}
+
+.copyButton:hover {
+  background-color: var(--gray-100);
+}
+
+/* Tab Content */
+.tabContent {
+  margin-top: var(--space-6);
+}
+
+/* Overview Tab */
+.overviewTab {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.statCard {
+  padding: var(--space-6);
+  text-align: center;
+}
+
+.statValue {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  color: var(--primary);
+  margin-bottom: var(--space-2);
+}
+
+.statLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  font-weight: var(--font-medium);
+}
+
+/* Verification Card */
+.verificationCard {
+  padding: var(--space-6);
+}
+
+.cardTitle {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.verificationStatus {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.currentLevel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--info-light) 100%);
+  border-radius: var(--radius-md);
+}
+
+.levelBadge {
+  font-size: var(--text-4xl);
+}
+
+.levelName {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  color: var(--primary-dark);
+}
+
+.levelDescription {
+  font-size: var(--text-sm);
+  color: var(--primary-dark);
+  opacity: 0.8;
+}
+
+.permissions {
+  padding: var(--space-4);
+  background-color: var(--gray-50);
+  border-radius: var(--radius-md);
+}
+
+.permissionsTitle {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-3) 0;
+}
+
+.permissionsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2);
+}
+
+.permissionItem {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+/* Activity Card */
+.activityCard {
+  padding: var(--space-6);
+}
+
+.activityGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.activityItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background-color: var(--gray-50);
+  border-radius: var(--radius-md);
+}
+
+.activityIcon {
+  font-size: var(--text-2xl);
+}
+
+.activityCount {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+}
+
+.activityLabel {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+/* Activity Tab */
+.activityTab {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.activityHistoryCard {
+  padding: var(--space-6);
+}
+
+.activityList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.activityHistoryItem {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  transition: var(--transition-all);
+}
+
+.activityHistoryItem:hover {
+  background-color: var(--gray-50);
+}
+
+.activityHistoryIcon {
+  font-size: var(--text-xl);
+  flex-shrink: 0;
+}
+
+.activityHistoryContent {
+  flex: 1;
+}
+
+.activityHistoryText {
+  font-size: var(--text-base);
+  color: var(--text-primary);
+  margin-bottom: var(--space-1);
+}
+
+.activityHistoryTime {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+}
+
+/* Verification Tab */
+.verificationTab {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.verificationOptionsCard {
+  padding: var(--space-6);
+}
+
+.levelCard {
+  padding: var(--space-4);
+  margin-bottom: var(--space-4);
+  border: 2px solid var(--border-light);
+  border-radius: var(--radius-md);
+  transition: var(--transition-all);
+}
+
+.levelCardActive {
+  border-color: var(--primary);
+  background-color: var(--primary-light);
+}
+
+.levelHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.levelIcon {
+  font-size: var(--text-3xl);
+}
+
+.levelTitle {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+}
+
+.levelSubtitle {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.levelFeatures {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-3) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.levelFeatures li {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  padding-left: var(--space-5);
+  position: relative;
+}
+
+.levelFeatures li::before {
+  content: '•';
+  position: absolute;
+  left: var(--space-2);
+  color: var(--primary);
+}
+
+.levelRequirements {
+  padding: var(--space-3);
+  background-color: var(--info-light);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  color: var(--info-dark);
+}
+
+/* Settings Tab */
+.settingsTab {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.settingsCard {
+  padding: var(--space-6);
+}
+
+.settingsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .profileHeader {
+    flex-direction: column;
+  }
+
+  .statsGrid,
+  .activityGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .permissionsList {
+    grid-template-columns: 1fr;
+  }
+}

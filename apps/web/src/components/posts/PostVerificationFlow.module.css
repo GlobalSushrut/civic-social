@@ -1,0 +1,222 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.flowCard {
+  padding: 2rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #f3f4f6;
+}
+
+.header h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.location {
+  color: #6b7280;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.statusBadge {
+  padding: 0.75rem 1.5rem;
+  border-radius: 20px;
+  color: white;
+  font-weight: 600;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.destination {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f9fafb;
+  border-radius: 12px;
+}
+
+.destination h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+}
+
+.destination p {
+  color: #6b7280;
+  margin: 0 0 1rem 0;
+}
+
+.flow {
+  margin-bottom: 2rem;
+}
+
+.flow > h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 1.5rem 0;
+}
+
+.step {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.step:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.1);
+}
+
+.stepComplete {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.05) 0%, rgba(5, 150, 105, 0.05) 100%);
+  border-color: #10b981;
+}
+
+.stepNumber {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.stepComplete .stepNumber {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.stepContent {
+  flex: 1;
+}
+
+.stepContent h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+}
+
+.stepContent p {
+  color: #6b7280;
+  margin: 0 0 1rem 0;
+}
+
+.stepActions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.approval {
+  padding: 1rem;
+  background: rgba(16, 185, 129, 0.1);
+  border-left: 3px solid #10b981;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.approval p {
+  margin: 0 0 0.25rem 0;
+  color: #059669;
+  font-weight: 500;
+}
+
+.approvalTime {
+  font-size: 0.875rem;
+  color: #6b7280 !important;
+  font-weight: 400 !important;
+}
+
+.signature {
+  font-family: 'Courier New', monospace;
+  font-size: 0.75rem;
+  color: #374151 !important;
+  background: #f3f4f6;
+  padding: 0.5rem;
+  border-radius: 4px;
+  overflow-wrap: break-word;
+}
+
+.diagram {
+  padding: 1.5rem;
+  background: #f9fafb;
+  border-radius: 12px;
+}
+
+.diagram h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+}
+
+.flowPath {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.pathNode {
+  padding: 1rem 1.5rem;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #374151;
+  text-align: center;
+  min-width: 120px;
+}
+
+.pathArrow {
+  font-size: 1.5rem;
+  color: #3b82f6;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .step {
+    flex-direction: column;
+  }
+
+  .stepActions {
+    flex-direction: column;
+  }
+
+  .stepActions button {
+    width: 100%;
+  }
+
+  .flowPath {
+    flex-direction: column;
+  }
+
+  .pathArrow {
+    transform: rotate(90deg);
+  }
+}

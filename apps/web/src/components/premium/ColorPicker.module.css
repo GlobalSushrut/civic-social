@@ -1,0 +1,73 @@
+.container {
+  padding: 1rem;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.preview {
+  width: 48px;
+  height: 48px;
+  border-radius: 0.5rem;
+  border: 2px solid #e5e7eb;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.preview:hover {
+  transform: scale(1.05);
+}
+
+.input {
+  flex: 1;
+}
+
+.nativePicker {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.presets {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.presetsLabel {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.presetsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+}
+
+.presetButton {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.presetButton:hover {
+  transform: scale(1.1);
+}

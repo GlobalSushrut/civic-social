@@ -1,0 +1,113 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.voteInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.voteTitle {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.voteDescription {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: var(--leading-relaxed);
+  margin: 0;
+}
+
+.weightInfo {
+  display: flex;
+  justify-content: center;
+}
+
+.weightCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%);
+  border-radius: var(--radius-lg);
+  min-width: 200px;
+}
+
+.weightLabel {
+  font-size: var(--text-xs);
+  font-weight: var(--font-medium);
+  color: var(--primary-dark);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+}
+
+.weightValue {
+  font-size: var(--text-4xl);
+  font-weight: var(--font-bold);
+  color: var(--primary-dark);
+  line-height: var(--leading-none);
+}
+
+.weightRole {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--primary-dark);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.checkboxGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.optionCard {
+  padding: var(--space-4);
+  background-color: var(--gray-50);
+  border-radius: var(--radius-md);
+  border: 2px solid transparent;
+  transition: var(--transition-all);
+}
+
+.optionCard:hover {
+  border-color: var(--primary-light);
+  background-color: var(--bg-primary);
+}
+
+.optionDescription {
+  margin: var(--space-2) 0 0 var(--space-8);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: var(--leading-normal);
+}
+
+.accountability {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background-color: var(--info-light);
+  border-radius: var(--radius-md);
+}
+
+.accountabilityIcon {
+  font-size: var(--text-xl);
+  flex-shrink: 0;
+}
+
+.accountabilityText {
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  line-height: var(--leading-relaxed);
+}

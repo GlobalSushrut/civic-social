@@ -1,0 +1,121 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2rem 1rem;
+}
+
+.content {
+  width: 100%;
+  max-width: 42rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.card {
+  padding: 2rem;
+}
+
+.stepContent {
+  margin-top: 2rem;
+}
+
+.stepContent h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+}
+
+.seedPhrase {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  background: #f9fafb;
+  border-radius: 0.5rem;
+}
+
+.seedWord {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background: white;
+  border-radius: 0.375rem;
+  border: 1px solid #e5e7eb;
+}
+
+.wordNumber {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  font-weight: 600;
+  min-width: 1.5rem;
+}
+
+.word {
+  font-family: 'Courier New', monospace;
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.checkbox input {
+  margin-top: 0.25rem;
+}
+
+.checkbox label {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: white;
+  font-size: 0.875rem;
+}
+
+.link {
+  color: white;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .seedPhrase {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .actions {
+    flex-direction: column;
+  }
+}

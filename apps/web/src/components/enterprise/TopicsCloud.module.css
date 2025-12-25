@@ -1,0 +1,4 @@
+.container { padding: 1.5rem; }
+.cloud { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+.topic { padding: 0.5rem 1rem; background: #eff6ff; color: #1e40af; border-radius: 0.5rem; cursor: pointer; transition: all 0.2s; }
+.topic:hover { background: #dbeafe; transform: scale(1.05); }

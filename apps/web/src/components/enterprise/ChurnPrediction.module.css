@@ -1,0 +1,7 @@
+.container { padding: 1.5rem; }
+.subtitle { font-size: 0.875rem; color: #6b7280; margin: 0.5rem 0 1rem 0; }
+.list { display: flex; flex-direction: column; gap: 0.75rem; }
+.item { display: flex; align-items: center; gap: 1rem; padding: 0.75rem; background: #fef2f2; border-radius: 0.5rem; }
+.info { flex: 1; }
+.name { display: block; font-weight: 600; }
+.lastActive { display: block; font-size: 0.875rem; color: #6b7280; }

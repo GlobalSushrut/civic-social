@@ -1,0 +1,38 @@
+.container {
+  width: 100%;
+}
+
+.observer {
+  width: 100%;
+  min-height: 1px;
+}
+
+.loader {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+}
+
+.spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  color: #6b7280;
+}
+
+.spinner span {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.spinnerCircle {
+  animation: spin 1s linear infinite;
+  color: #3b82f6;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

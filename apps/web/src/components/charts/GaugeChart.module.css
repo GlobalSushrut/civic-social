@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.valueText {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.labelText {
+  font-size: 14px;
+  font-weight: 500;
+}

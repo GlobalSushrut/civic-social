@@ -1,0 +1,5 @@
+.container { padding: 1.5rem; text-align: center; }
+.breakdown { display: flex; justify-content: space-around; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #e5e7eb; }
+.item { text-align: center; }
+.label { display: block; font-size: 0.875rem; color: #6b7280; }
+.value { display: block; font-size: 1.25rem; font-weight: 700; margin-top: 0.25rem; }

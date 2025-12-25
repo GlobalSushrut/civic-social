@@ -1,0 +1,5 @@
+.container { padding: 1.5rem; }
+.subtitle { font-size: 0.875rem; color: #6b7280; margin: 0.5rem 0 1.5rem 0; }
+.legend { display: flex; gap: 1.5rem; justify-content: center; margin-top: 1rem; }
+.legendItem { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; }
+.dot { width: 12px; height: 12px; border-radius: 50%; }

@@ -1,0 +1,132 @@
+.container {
+  position: fixed;
+  z-index: var(--z-toast);
+  pointer-events: none;
+}
+
+/* Positions */
+.top-left {
+  top: var(--space-4);
+  left: var(--space-4);
+}
+
+.top-center {
+  top: var(--space-4);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.top-right {
+  top: var(--space-4);
+  right: var(--space-4);
+}
+
+.bottom-left {
+  bottom: var(--space-4);
+  left: var(--space-4);
+}
+
+.bottom-center {
+  bottom: var(--space-4);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.bottom-right {
+  bottom: var(--space-4);
+  right: var(--space-4);
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  pointer-events: auto;
+  min-width: 300px;
+  max-width: 500px;
+  animation: slideIn var(--duration-base) var(--ease-out);
+}
+
+/* Variants */
+.success {
+  border-left: 4px solid var(--success);
+  color: var(--success-dark);
+}
+
+.error {
+  border-left: 4px solid var(--danger);
+  color: var(--danger-dark);
+}
+
+.warning {
+  border-left: 4px solid var(--warning);
+  color: var(--warning-dark);
+}
+
+.info {
+  border-left: 4px solid var(--info);
+  color: var(--info-dark);
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.message {
+  flex: 1;
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+}
+
+.closeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-colors);
+  flex-shrink: 0;
+}
+
+.closeButton:hover {
+  background-color: var(--gray-100);
+  color: var(--text-primary);
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .container {
+    left: var(--space-4) !important;
+    right: var(--space-4) !important;
+    transform: none !important;
+  }
+
+  .toast {
+    min-width: auto;
+    max-width: none;
+  }
+}

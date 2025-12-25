@@ -1,0 +1,67 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.issueInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  background-color: var(--gray-50);
+  border-radius: var(--radius-md);
+}
+
+.issueLabel {
+  font-size: var(--text-xs);
+  font-weight: var(--font-medium);
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+}
+
+.issueTitle {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+}
+
+.voiceSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.voiceHint {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  margin: 0;
+  text-align: center;
+}
+
+.examples {
+  padding: var(--space-4);
+  background-color: var(--success-light);
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--success);
+}
+
+.examplesTitle {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--success-dark);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.examplesList {
+  margin: 0;
+  padding-left: var(--space-5);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  line-height: var(--leading-relaxed);
+}
+
+.examplesList li {
+  margin-bottom: var(--space-1);
+}

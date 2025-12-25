@@ -1,0 +1,165 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: var(--z-modal-backdrop);
+  animation: fadeIn var(--duration-base) var(--ease-out);
+}
+
+.drawer {
+  position: fixed;
+  background-color: var(--bg-primary);
+  box-shadow: var(--shadow-xl);
+  z-index: var(--z-modal);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Position */
+.top {
+  top: 0;
+  left: 0;
+  right: 0;
+  animation: slideDown var(--duration-slow) var(--ease-out);
+}
+
+.bottom {
+  bottom: 0;
+  left: 0;
+  right: 0;
+  animation: slideUp var(--duration-slow) var(--ease-out);
+}
+
+.left {
+  top: 0;
+  left: 0;
+  bottom: 0;
+  animation: slideInLeft var(--duration-slow) var(--ease-out);
+}
+
+.right {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  animation: slideInRight var(--duration-slow) var(--ease-out);
+}
+
+/* Size */
+.sm.left,
+.sm.right {
+  width: 280px;
+}
+
+.md.left,
+.md.right {
+  width: 360px;
+}
+
+.lg.left,
+.lg.right {
+  width: 480px;
+}
+
+.sm.top,
+.sm.bottom {
+  height: 200px;
+}
+
+.md.top,
+.md.bottom {
+  height: 300px;
+}
+
+.lg.top,
+.lg.bottom {
+  height: 400px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.title {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.closeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-colors);
+}
+
+.closeButton:hover {
+  background-color: var(--gray-100);
+  color: var(--text-primary);
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-4);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}

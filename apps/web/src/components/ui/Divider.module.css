@@ -1,0 +1,67 @@
+.divider {
+  background: #e5e7eb;
+}
+
+.divider.horizontal {
+  width: 100%;
+  height: 1px;
+}
+
+.divider.vertical {
+  width: 1px;
+  height: 100%;
+}
+
+.divider.sm {
+  margin: 0.5rem 0;
+}
+
+.divider.md {
+  margin: 1rem 0;
+}
+
+.divider.lg {
+  margin: 1.5rem 0;
+}
+
+.divider.vertical.sm {
+  margin: 0 0.5rem;
+}
+
+.divider.vertical.md {
+  margin: 0 1rem;
+}
+
+.divider.vertical.lg {
+  margin: 0 1.5rem;
+}
+
+.dividerWithText {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.dividerWithText.sm {
+  margin: 0.5rem 0;
+}
+
+.dividerWithText.md {
+  margin: 1rem 0;
+}
+
+.dividerWithText.lg {
+  margin: 1.5rem 0;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+.text {
+  color: #6b7280;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}

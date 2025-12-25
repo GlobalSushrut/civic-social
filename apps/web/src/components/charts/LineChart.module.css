@@ -1,0 +1,34 @@
+.container {
+  position: relative;
+  width: 100%;
+}
+
+.svg {
+  width: 100%;
+  height: 100%;
+}
+
+.grid line {
+  stroke-dasharray: 2, 2;
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+.labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  padding: 0 0.5rem;
+}
+
+.label {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
